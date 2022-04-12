@@ -1,6 +1,6 @@
 # WPFScreenHelper
 
-The main purpose of this library is to eliminate the dependency on **Windows Forms** libraries when developing in **WPF**. There is also an extension of methods to make it convenient to work with multiple monitor setups and dpi awareness in mind.
+The main purpose of this library is to eliminate the dependency on **Windows Forms** [libraries](https://docs.microsoft.com/en-us/dotnet/api/system.windows.forms.screen) when developing in **WPF**. There is also an extension of methods to make it convenient to work with multiple monitor setups and dpi awareness in mind.
 
 ## What's new
 
